@@ -1,0 +1,20 @@
+after deploying vm just run userdata.sh file 
+
+chmod 777 userdata.sh
+
+sudo ./userdata.sh
+
+after that just test by using below curl
+
+---
+
+curl -X POST http://127.0.0.1:6000/predict -H "Content-Type: application/json" -d '{"text":"I want to cancel my subscription"}'
+{"intent":"complaint"}
+
+---
+
+want to test status of application run below command
+
+-
+system status intent_gunicorn
+- 
